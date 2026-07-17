@@ -5,6 +5,10 @@ A stunning, high-end brochure website template for premium cafes and coffee shop
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
+## Deployment link
+
+https://cafe-agency.vercel.app/
+
 ## ✨ Features
 
 - **Cinematic Hero Section** - Full-height parallax background with elegant typography
@@ -28,12 +32,14 @@ This template embodies the aesthetic of a luxury coffee house:
 ## 🚀 Quick Start
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/yourusername/cafe-template.git
    cd cafe-template
    ```
 
 2. **Open in browser**
+
    ```bash
    # Simply open index.html in your browser
    open index.html
@@ -62,11 +68,11 @@ Edit the CSS variables in `style.css`:
 
 ```css
 :root {
-    --color-espresso: #2C1810;
-    --color-warm-brown: #5D4037;
-    --color-soft-cream: #F5F0E8;
-    --color-warm-beige: #E8DCC8;
-    --color-gold: #C9A86A;
+  --color-espresso: #2c1810;
+  --color-warm-brown: #5d4037;
+  --color-soft-cream: #f5f0e8;
+  --color-warm-beige: #e8dcc8;
+  --color-gold: #c9a86a;
 }
 ```
 
@@ -76,9 +82,9 @@ Edit the menu sections in `index.html`:
 
 ```html
 <div class="menu__item">
-    <span class="menu__item-name">Your Item Name</span>
-    <span class="menu__item-dots"></span>
-    <span class="menu__item-price">₹XXX</span>
+  <span class="menu__item-name">Your Item Name</span>
+  <span class="menu__item-dots"></span>
+  <span class="menu__item-price">₹XXX</span>
 </div>
 ```
 
@@ -88,11 +94,11 @@ Replace the Unsplash placeholder URLs in `style.css`:
 
 ```css
 .hero {
-    background-image: url('your-hero-image.jpg');
+  background-image: url("your-hero-image.jpg");
 }
 
 .gallery__item:nth-child(1) .gallery__image {
-    background-image: url('your-gallery-image-1.jpg');
+  background-image: url("your-gallery-image-1.jpg");
 }
 ```
 
@@ -102,9 +108,9 @@ Edit the "Visit Us" section in `index.html`:
 
 ```html
 <div class="visit__detail">
-    <h3 class="visit__detail-title">Contact</h3>
-    <p>Phone: <a href="tel:+919876543210">Your Phone</a></p>
-    <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+  <h3 class="visit__detail-title">Contact</h3>
+  <p>Phone: <a href="tel:+919876543210">Your Phone</a></p>
+  <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
 </div>
 ```
 
@@ -168,4 +174,4 @@ For questions or support, please open an issue on GitHub.
 
 **Built with ❤️ and ☕ by your web agency in India**
 
-*Crafting ultra-fast, beautiful websites for the hospitality industry*
+_Crafting ultra-fast, beautiful websites for the hospitality industry_
